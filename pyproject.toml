@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fbrel-lab"
+version = "0.1.0"
+description = "Exact simulation of fixed-length feedback reliability of finite DMCs (arXiv:2612.28071)"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["fbrel_lab"]
